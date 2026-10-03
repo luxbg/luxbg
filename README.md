@@ -6,8 +6,10 @@ Over the years, I have built APIs, payment systems, blockchain infrastructure, w
 
 I care about performance, scalability, clean architecture, and making sure financial systems do not accidentally turn into donation platforms.
 
-I have not been working since 2025, so most of my professional work and contributions are still sitting inside private repositories. That means my GitHub activity may look suspiciously quiet, but I promise I did not suddenly forget how computers work.
+I spent 2022 to 2026 building wallet backends at Tokeo (formerly Danketsu), then took a detour into cold calling at Throxy, where I naturally ended up writing tools instead of just making calls. Most of my professional work sits in private repositories, so my GitHub activity may look suspiciously quiet, but I promise I did not suddenly forget how computers work.
 
-Most of the interesting code is private, most of the public code is unfinished, and most of the finished personal projects are waiting for me to write a README.
+Right now I am looking for remote backend or full stack work, and building [Furqan](https://github.com/luxbg/Furqan), a Quran recitation tracker that runs speech recognition on your device.
+
+Most of the interesting code is private, and the personal projects are slowly getting the READMEs they deserve.
 
 Building things, breaking things, fixing them before anyone notices, and occasionally convincing distributed systems to behave.
